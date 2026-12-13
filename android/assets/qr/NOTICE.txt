@@ -1,0 +1,11 @@
+jsQR — copyright Cosmo Wolfe and jsQR contributors; portions of its QR decoding
+code are based on ZXing (copyright ZXing authors). Distributed under the
+Apache License, Version 2.0; a copy is included in LICENSE.
+
+Upstream: https://github.com/cozmo/jsQR
+License: https://github.com/cozmo/jsQR/blob/master/LICENSE
+Local source of this distribution: the standalone jsQR factory already bundled
+in Ledger Live Desktop 2.77.2. Only that factory is included, without Ledger
+application code. The factory has a replacement browser global export wrapper.
+The precise upstream jsQR version is not recorded in the bundled module.
+Bebes supplies the separate file qr-input.js for image and video input.
